@@ -19,7 +19,7 @@ public class PalmerPenguinsDB
         try {
             Class.forName(CLASS_NAME);
     
-            try (Connection con = DriverManager.getConnection(CONN_URL);
+               try (Connection con = DriverManager.getConnection(CONN_URL);
                  Statement stmt = con.createStatement()) {
     
                 try {
